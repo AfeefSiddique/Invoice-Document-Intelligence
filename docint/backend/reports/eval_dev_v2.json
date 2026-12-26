@@ -1,0 +1,661 @@
+{
+ "documents": 46,
+ "valid_documents": 40,
+ "documents_corrupt_or_unreadable": 6,
+ "document_success_rate_pct": 100.0,
+ "document_failure_rate_pct": 0.0,
+ "corrupt_files_handled_gracefully_pct": 100.0,
+ "extraction": {
+  "invoices_expected": 48,
+  "invoices_found": 48,
+  "invoice_recall_pct": 100.0,
+  "spurious_invoices": 0,
+  "field_accuracy_pct": {
+   "invoice_number": 100.0,
+   "invoice_date": 100.0,
+   "supplier_name": 100.0,
+   "customer_name": 97.9,
+   "subtotal": 100.0,
+   "tax": 100.0,
+   "total": 100.0,
+   "currency": 100.0
+  },
+  "overall_field_accuracy_pct": 99.7,
+  "invented_values": {
+   "invoice_date": 0
+  },
+  "invoice_exact_match_pct": 97.9,
+  "line_item_recall_pct": 99.5,
+  "line_items_expected": 204,
+  "line_items_spurious": 1
+ },
+ "extraction_by_kind": {
+  "csv_flat": {
+   "invoices_expected": 5,
+   "invoices_found": 5,
+   "invoice_recall_pct": 100.0,
+   "spurious_invoices": 0,
+   "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 100.0
+   },
+   "overall_field_accuracy_pct": 100.0,
+   "invented_values": {},
+   "invoice_exact_match_pct": 100.0,
+   "line_item_recall_pct": 100.0,
+   "line_items_expected": 22,
+   "line_items_spurious": 0
+  },
+  "digital_pdf": {
+   "invoices_expected": 26,
+   "invoices_found": 26,
+   "invoice_recall_pct": 100.0,
+   "spurious_invoices": 0,
+   "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 100.0
+   },
+   "overall_field_accuracy_pct": 100.0,
+   "invented_values": {
+    "invoice_date": 0
+   },
+   "invoice_exact_match_pct": 100.0,
+   "line_item_recall_pct": 100.0,
+   "line_items_expected": 104,
+   "line_items_spurious": 0
+  },
+  "digital_pdf_multi_invoice": {
+   "invoices_expected": 3,
+   "invoices_found": 3,
+   "invoice_recall_pct": 100.0,
+   "spurious_invoices": 0,
+   "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 100.0
+   },
+   "overall_field_accuracy_pct": 100.0,
+   "invented_values": {},
+   "invoice_exact_match_pct": 100.0,
+   "line_item_recall_pct": 100.0,
+   "line_items_expected": 8,
+   "line_items_spurious": 0
+  },
+  "digital_pdf_multipage": {
+   "invoices_expected": 1,
+   "invoices_found": 1,
+   "invoice_recall_pct": 100.0,
+   "spurious_invoices": 0,
+   "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 100.0
+   },
+   "overall_field_accuracy_pct": 100.0,
+   "invented_values": {},
+   "invoice_exact_match_pct": 100.0,
+   "line_item_recall_pct": 100.0,
+   "line_items_expected": 17,
+   "line_items_spurious": 0
+  },
+  "scan_clean": {
+   "invoices_expected": 2,
+   "invoices_found": 2,
+   "invoice_recall_pct": 100.0,
+   "spurious_invoices": 0,
+   "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 100.0
+   },
+   "overall_field_accuracy_pct": 100.0,
+   "invented_values": {},
+   "invoice_exact_match_pct": 100.0,
+   "line_item_recall_pct": 100.0,
+   "line_items_expected": 12,
+   "line_items_spurious": 0
+  },
+  "scan_mild": {
+   "invoices_expected": 4,
+   "invoices_found": 4,
+   "invoice_recall_pct": 100.0,
+   "spurious_invoices": 0,
+   "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 100.0
+   },
+   "overall_field_accuracy_pct": 100.0,
+   "invented_values": {},
+   "invoice_exact_match_pct": 100.0,
+   "line_item_recall_pct": 100.0,
+   "line_items_expected": 8,
+   "line_items_spurious": 0
+  },
+  "scan_poor": {
+   "invoices_expected": 2,
+   "invoices_found": 2,
+   "invoice_recall_pct": 100.0,
+   "spurious_invoices": 0,
+   "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 50.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 100.0
+   },
+   "overall_field_accuracy_pct": 93.8,
+   "invented_values": {},
+   "invoice_exact_match_pct": 50.0,
+   "line_item_recall_pct": 87.5,
+   "line_items_expected": 8,
+   "line_items_spurious": 1
+  },
+  "xlsx_flat": {
+   "invoices_expected": 4,
+   "invoices_found": 4,
+   "invoice_recall_pct": 100.0,
+   "spurious_invoices": 0,
+   "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 100.0
+   },
+   "overall_field_accuracy_pct": 100.0,
+   "invented_values": {},
+   "invoice_exact_match_pct": 100.0,
+   "line_item_recall_pct": 100.0,
+   "line_items_expected": 20,
+   "line_items_spurious": 0
+  },
+  "xlsx_form": {
+   "invoices_expected": 1,
+   "invoices_found": 1,
+   "invoice_recall_pct": 100.0,
+   "spurious_invoices": 0,
+   "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 100.0
+   },
+   "overall_field_accuracy_pct": 100.0,
+   "invented_values": {},
+   "invoice_exact_match_pct": 100.0,
+   "line_item_recall_pct": 100.0,
+   "line_items_expected": 5,
+   "line_items_spurious": 0
+  }
+ },
+ "validation": {
+  "injected_error_detection_recall_pct": 100.0,
+  "injected_errors": 10,
+  "clean_invoices": 38,
+  "clean_invoices_flagged_for_review": 4,
+  "false_review_rate_pct": 10.5
+ },
+ "timing": {
+  "total_wall_seconds": 6.2,
+  "pages_processed": 44,
+  "mean_seconds_per_document": 0.14,
+  "median_seconds_per_document": 0.01,
+  "p95_seconds_per_document": 0.67,
+  "mean_seconds_per_page": 0.142
+ },
+ "issues": [
+  {
+   "file": "multi_invoice_T2.pdf",
+   "clean_but_flagged": [
+    "LOW_CONFIDENCE"
+   ]
+  },
+  {
+   "file": "multi_invoice_T2.pdf",
+   "clean_but_flagged": [
+    "LOW_CONFIDENCE"
+   ]
+  },
+  {
+   "file": "multi_invoice_T2.pdf",
+   "clean_but_flagged": [
+    "LOW_CONFIDENCE"
+   ]
+  },
+  {
+   "file": "scan_T1_poor_6.jpg",
+   "clean_but_flagged": [
+    "ITEMS_SUBTOTAL_MISMATCH",
+    "LINE_ITEM_MISMATCH"
+   ]
+  }
+ ],
+ "per_file": [
+  {
+   "file": "digital_T1_0.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.03,
+   "pages": 1
+  },
+  {
+   "file": "digital_T1_1.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T1_2.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T1_3.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T1_4.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T1_5.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T1_6.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T1_7.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T2_0.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T2_1.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T2_2.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T2_3.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T2_4.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T2_5.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T2_6.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T2_7.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T3_0.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T3_1.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T3_2.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T3_3.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T3_4.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T3_5.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T3_6.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_T3_7.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "multipage_T1.pdf",
+   "kind": "digital_pdf_multipage",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.02,
+   "pages": 2
+  },
+  {
+   "file": "multi_invoice_T2.pdf",
+   "kind": "digital_pdf_multi_invoice",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.02,
+   "pages": 3
+  },
+  {
+   "file": "dup_a.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.02,
+   "pages": 1
+  },
+  {
+   "file": "dup_b.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "scan_T1_clean_0.jpg",
+   "kind": "scan_clean",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.54,
+   "pages": 1
+  },
+  {
+   "file": "scan_T2_mild_1.png",
+   "kind": "scan_mild",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.55,
+   "pages": 1
+  },
+  {
+   "file": "scan_T3_mild_2.jpg",
+   "kind": "scan_mild",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.52,
+   "pages": 1
+  },
+  {
+   "file": "scan_T1_poor_3.png",
+   "kind": "scan_poor",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.94,
+   "pages": 1
+  },
+  {
+   "file": "scan_T2_clean_4.pdf",
+   "kind": "scan_clean",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.67,
+   "pages": 1
+  },
+  {
+   "file": "scan_T3_mild_5.tif",
+   "kind": "scan_mild",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.67,
+   "pages": 1
+  },
+  {
+   "file": "scan_T1_poor_6.jpg",
+   "kind": "scan_poor",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.65,
+   "pages": 1
+  },
+  {
+   "file": "scan_T2_mild_7.png",
+   "kind": "scan_mild",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.68,
+   "pages": 1
+  },
+  {
+   "file": "sheet_form.xlsx",
+   "kind": "xlsx_form",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.03,
+   "pages": 2
+  },
+  {
+   "file": "sheet_flat.xlsx",
+   "kind": "xlsx_flat",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.05,
+   "pages": 1
+  },
+  {
+   "file": "flat.csv",
+   "kind": "csv_flat",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.02,
+   "pages": 1
+  },
+  {
+   "file": "flat_semicolon.csv",
+   "kind": "csv_flat",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.02,
+   "pages": 1
+  },
+  {
+   "file": "corrupt_truncated.pdf",
+   "kind": "corrupt",
+   "status": "failed",
+   "error_code": "CORRUPT_FILE",
+   "seconds": 0.0,
+   "pages": 0,
+   "failure_handled": true
+  },
+  {
+   "file": "corrupt_garbage.pdf",
+   "kind": "corrupt",
+   "status": "failed",
+   "error_code": "CORRUPT_FILE",
+   "seconds": 0.0,
+   "pages": 0,
+   "failure_handled": true
+  },
+  {
+   "file": "corrupt_empty.png",
+   "kind": "corrupt",
+   "status": "failed",
+   "error_code": "EMPTY_FILE",
+   "seconds": 0.0,
+   "pages": 0,
+   "failure_handled": true
+  },
+  {
+   "file": "corrupt_image.jpg",
+   "kind": "corrupt",
+   "status": "failed",
+   "error_code": "CORRUPT_FILE",
+   "seconds": 0.0,
+   "pages": 0,
+   "failure_handled": true
+  },
+  {
+   "file": "corrupt_book.xlsx",
+   "kind": "corrupt",
+   "status": "failed",
+   "error_code": "CORRUPT_FILE",
+   "seconds": 0.0,
+   "pages": 0,
+   "failure_handled": true
+  },
+  {
+   "file": "blank_page.png",
+   "kind": "corrupt",
+   "status": "failed",
+   "error_code": "NO_TEXT",
+   "seconds": 0.29,
+   "pages": 0,
+   "failure_handled": true
+  }
+ ],
+ "dataset": {
+  "generate": "dev",
+  "dir": "/tmp/docint_ds_dev_y5ig81yc",
+  "templates": [
+   "T1",
+   "T2",
+   "T3"
+  ]
+ }
+}

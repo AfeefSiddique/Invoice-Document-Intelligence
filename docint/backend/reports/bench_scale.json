@@ -1,0 +1,22 @@
+{
+ "workers": 2,
+ "wall_seconds": 17.0,
+ "results": [
+  {
+   "file": "big_digital.pdf",
+   "status": "needs_review",
+   "pages": 1000,
+   "seconds": 5.1,
+   "invoices": 1000,
+   "sec_per_page": 0.005
+  },
+  {
+   "file": "big_scan.pdf",
+   "status": "needs_review",
+   "pages": 40,
+   "seconds": 16.9,
+   "invoices": 40,
+   "sec_per_page": 0.422
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "files": 1007,
+ "invoices": 1005,
+ "blank_zero_value_invoices": 15,
+ "unreadable": 2,
+ "evaluated": 990,
+ "field_found_pct": {
+  "invoice_number": 99.9,
+  "invoice_date": 100.0,
+  "supplier_name": 100.0,
+  "customer_name": 100.0,
+  "currency": 100.0,
+  "subtotal": 100.0,
+  "total": 100.0
+ },
+ "total_reconciles_pct": 100.0,
+ "items_match_subtotal_pct": 100.0,
+ "flagged_for_review_pct": 100.0,
+ "issue_codes": {
+  "OLD_DATE": 990,
+  "MISSING_FIELD": 1
+ },
+ "seconds_per_invoice": 0.002,
+ "note": "no ground truth: consistency/presence only, not accuracy"
+}

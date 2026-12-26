@@ -1,0 +1,349 @@
+{
+ "documents": 24,
+ "valid_documents": 24,
+ "documents_corrupt_or_unreadable": 0,
+ "document_success_rate_pct": 100.0,
+ "document_failure_rate_pct": 0.0,
+ "corrupt_files_handled_gracefully_pct": null,
+ "extraction": {
+  "invoices_expected": 24,
+  "invoices_found": 24,
+  "invoice_recall_pct": 100.0,
+  "spurious_invoices": 0,
+  "field_accuracy_pct": {
+   "invoice_number": 100.0,
+   "invoice_date": 100.0,
+   "supplier_name": 100.0,
+   "customer_name": 91.7,
+   "subtotal": 83.3,
+   "tax": 100.0,
+   "total": 100.0,
+   "currency": 83.3
+  },
+  "overall_field_accuracy_pct": 94.8,
+  "invented_values": {
+   "invoice_date": 0
+  },
+  "invoice_exact_match_pct": 62.5,
+  "line_item_recall_pct": 100.0,
+  "line_items_expected": 104,
+  "line_items_spurious": 0
+ },
+ "extraction_by_kind": {
+  "digital_pdf": {
+   "invoices_expected": 16,
+   "invoices_found": 16,
+   "invoice_recall_pct": 100.0,
+   "spurious_invoices": 0,
+   "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 75.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 100.0
+   },
+   "overall_field_accuracy_pct": 96.9,
+   "invented_values": {
+    "invoice_date": 0
+   },
+   "invoice_exact_match_pct": 75.0,
+   "line_item_recall_pct": 100.0,
+   "line_items_expected": 65,
+   "line_items_spurious": 0
+  },
+  "scan_clean": {
+   "invoices_expected": 2,
+   "invoices_found": 2,
+   "invoice_recall_pct": 100.0,
+   "spurious_invoices": 0,
+   "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 0.0
+   },
+   "overall_field_accuracy_pct": 87.5,
+   "invented_values": {},
+   "invoice_exact_match_pct": 0.0,
+   "line_item_recall_pct": 100.0,
+   "line_items_expected": 10,
+   "line_items_spurious": 0
+  },
+  "scan_mild": {
+   "invoices_expected": 4,
+   "invoices_found": 4,
+   "invoice_recall_pct": 100.0,
+   "spurious_invoices": 0,
+   "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 75.0
+   },
+   "overall_field_accuracy_pct": 96.9,
+   "invented_values": {},
+   "invoice_exact_match_pct": 75.0,
+   "line_item_recall_pct": 100.0,
+   "line_items_expected": 20,
+   "line_items_spurious": 0
+  },
+  "scan_poor": {
+   "invoices_expected": 2,
+   "invoices_found": 2,
+   "invoice_recall_pct": 100.0,
+   "spurious_invoices": 0,
+   "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 0.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 50.0
+   },
+   "overall_field_accuracy_pct": 81.2,
+   "invented_values": {},
+   "invoice_exact_match_pct": 0.0,
+   "line_item_recall_pct": 100.0,
+   "line_items_expected": 9,
+   "line_items_spurious": 0
+  }
+ },
+ "validation": {
+  "injected_error_detection_recall_pct": 100.0,
+  "injected_errors": 6,
+  "clean_invoices": 18,
+  "clean_invoices_flagged_for_review": 1,
+  "false_review_rate_pct": 5.6
+ },
+ "timing": {
+  "total_wall_seconds": 6.4,
+  "pages_processed": 24,
+  "mean_seconds_per_document": 0.26,
+  "median_seconds_per_document": 0.01,
+  "p95_seconds_per_document": 0.69,
+  "mean_seconds_per_page": 0.265
+ },
+ "issues": [
+  {
+   "file": "scan_H3_poor_6.jpg",
+   "clean_but_flagged": [
+    "LINE_ITEM_MISMATCH"
+   ]
+  }
+ ],
+ "per_file": [
+  {
+   "file": "digital_H3_0.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.02,
+   "pages": 1
+  },
+  {
+   "file": "digital_H3_1.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_H3_2.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_H3_3.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_H3_4.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_H3_5.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_H3_6.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_H3_7.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_H4_0.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_H4_1.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_H4_2.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_H4_3.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_H4_4.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_H4_5.pdf",
+   "kind": "digital_pdf",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_H4_6.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "digital_H4_7.pdf",
+   "kind": "digital_pdf",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.01,
+   "pages": 1
+  },
+  {
+   "file": "scan_H3_clean_0.jpg",
+   "kind": "scan_clean",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.69,
+   "pages": 1
+  },
+  {
+   "file": "scan_H4_mild_1.png",
+   "kind": "scan_mild",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 1.36,
+   "pages": 1
+  },
+  {
+   "file": "scan_H3_mild_2.jpg",
+   "kind": "scan_mild",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.81,
+   "pages": 1
+  },
+  {
+   "file": "scan_H4_poor_3.png",
+   "kind": "scan_poor",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.66,
+   "pages": 1
+  },
+  {
+   "file": "scan_H3_clean_4.pdf",
+   "kind": "scan_clean",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.64,
+   "pages": 1
+  },
+  {
+   "file": "scan_H4_mild_5.tif",
+   "kind": "scan_mild",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.67,
+   "pages": 1
+  },
+  {
+   "file": "scan_H3_poor_6.jpg",
+   "kind": "scan_poor",
+   "status": "needs_review",
+   "error_code": null,
+   "seconds": 0.68,
+   "pages": 1
+  },
+  {
+   "file": "scan_H4_mild_7.png",
+   "kind": "scan_mild",
+   "status": "completed",
+   "error_code": null,
+   "seconds": 0.64,
+   "pages": 1
+  }
+ ],
+ "dataset": {
+  "generate": "heldout2",
+  "dir": "/tmp/docint_ds_heldout2_00kfnrq9",
+  "templates": [
+   "H3",
+   "H4"
+  ]
+ }
+}
